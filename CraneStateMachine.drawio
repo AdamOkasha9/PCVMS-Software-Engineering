@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Crane state machine" id="0">
+    <mxGraphModel dx="1071" dy="753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s0" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="102" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-6" edge="1" parent="1" source="s1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-12" edge="1" parent="1" source="s1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;In service&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;available for scheduling&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="262" x="263" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-5" edge="1" parent="1" source="s2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-10" edge="1" parent="1" source="s2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Fault reported&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;&amp;nbsp;alert supervisor&lt;br&gt;and technician&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="222" x="41" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-14" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="s1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="425" />
+              <mxPoint x="790" y="220" />
+              <mxPoint x="525" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Out of service&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;block from scheduling,&lt;br&gt;alert planner if assigned&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="270" x="439" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" edge="1" parent="1" source="s0" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s1" value="crane registered">
+          <mxGeometry relative="1" x="-0.0294" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="200" y="140" />
+              <mxPoint x="200" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5" edge="1" parent="1" source="s3" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" target="s3" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;repair failed / repeat repair&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.3333" y="121" as="geometry">
+            <mxPoint x="121" y="-115" as="offset" />
+            <Array as="points">
+              <mxPoint x="750" y="450" />
+              <mxPoint x="750" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t7" edge="1" parent="1" source="s1" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" target="s1" value="inspection recorded / update history&lt;br&gt;inspection overdue / flag, alert technician">
+          <mxGeometry relative="1" x="0.1091" y="110" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="570" y="120" />
+              <mxPoint x="570" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="fault reported" vertex="1">
+          <mxGeometry height="30" width="60" x="122" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="technician see the faults / fixes" vertex="1">
+          <mxGeometry height="30" width="125" x="331.5" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="technician mark it as not safe to use" vertex="1">
+          <mxGeometry height="30" width="125" x="288" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="technician mark it as out of service" vertex="1">
+          <mxGeometry height="30" width="125" x="511.5" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Zw7UiPsJsPOjdx0fHSSo-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="repair passed / record in service" vertex="1">
+          <mxGeometry height="30" width="110" x="810" y="320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

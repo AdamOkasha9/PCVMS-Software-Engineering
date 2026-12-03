@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="PortCall state machine" id="0">
+    <mxGraphModel dx="3883" dy="621" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s0" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="435" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Expected&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="370" y="101" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Arrived&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="233" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Berthed&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="29" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Loading/Unloading&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="166" x="21" y="483" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Completed&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;release berth,&lt;br&gt;update reports, send summary&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="254" x="-23" y="618" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Departed&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="29" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFF6D6;strokeColor=#BF9000;fontSize=12;verticalAlign=top;" value="&lt;b&gt;Cancelled&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="496" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="1" style="ellipse;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="91" y="897" as="geometry" />
+        </mxCell>
+        <mxCell id="s9" parent="1" style="ellipse;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="558" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" edge="1" parent="1" source="s0" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s1" value="notice submitted&amp;nbsp; / record port call">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" edge="1" parent="1" source="s1" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s1" value="ETA updated / notify planner&lt;br&gt;schedule saved / mark Scheduled&lt;br&gt;ETA + 2 h passed / flag late">
+          <mxGeometry relative="1" x="0.1333" y="90" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t2" edge="1" parent="1" source="s1" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s2" value="supervisor confirms arrival">
+          <mxGeometry relative="1" x="0.0607" y="-10" as="geometry">
+            <mxPoint x="-1" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t3" edge="1" parent="1" source="s1" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s7" value="agent cancels [not berthed]">
+          <mxGeometry relative="1" x="-0.1362" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="470" y="220" />
+              <mxPoint x="610" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t4" edge="1" parent="1" source="s2" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s7" value="agent cancels [not berthed]">
+          <mxGeometry relative="1" x="-0.146" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="571" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t5" edge="1" parent="1" source="s2" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s3" value="supervisor confirms berthing">
+          <mxGeometry relative="1" x="-0.2845" y="-13" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t6" edge="1" parent="1" source="s3" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s4" value="first task progress recorded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" edge="1" parent="1" source="s3" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s3" value="planned departure passed&amp;nbsp;&amp;nbsp;">
+          <mxGeometry relative="1" y="71" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t8" edge="1" parent="1" source="s4" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s4" value="delay recorded / store delay&lt;br&gt;planned departure passed&amp;nbsp;">
+          <mxGeometry relative="1" y="103" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9" edge="1" parent="1" source="s4" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s5" value="supervisor confirms work finished">
+          <mxGeometry relative="1" x="0.1059" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t10" edge="1" parent="1" source="s5" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s6" value="supervisor confirms departure">
+          <mxGeometry relative="1" x="-0.1905" y="6" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t11" edge="1" parent="1" source="s6" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t12" edge="1" parent="1" source="s7" style="endArrow=block;endFill=1;html=1;rounded=1;fontSize=10;edgeStyle=orthogonalEdgeStyle;" target="s9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
